@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-int main(){
+int main(int argc, char const *argv[]){
 
-    printf("Hello Wolrd\n");
+    printf("Hello %s\n", argv[1]);
 
     return 0;
 }
